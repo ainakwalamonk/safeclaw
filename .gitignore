@@ -1,0 +1,9 @@
+node_modules/
+dist/
+.env
+.env.local
+.mastra/
+.trigger/
+*.log
+.DS_Store
+package-lock.json
